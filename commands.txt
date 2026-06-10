@@ -1,0 +1,56 @@
+py -3.10 app\segmentation.py
+py -3.10 app\thyroid_data.py
+py -3.10 app\segnet.py
+py -3.10 app\classification.py
+
+
+py -3.10 -m streamlit run app/dashboard.py
+
+
+data.py
+segmentation.py
+roi.py or roii.py
+classification.py
+
+
+
+conn = pymysql.connect(
+    host="localhost",
+    user="root",
+    password="root",  # Replace with your MySQL password
+    database="thyroid_ai"
+)
+
+py -3.10 app\classsmysql.py
+py -3.10 app\thyroid_dashboard.py
+
+USE thyroid_ai;
+DESCRIBE prediction_results;
+
+to showcase result = SELECT * FROM prediction_results ORDER BY processed_at DESC LIMIT 1000;
+
+
+Frontend (Upload Image)
+        ↓
+FastAPI Backend
+        ↓
+Segmentation Model
+        ↓
+ROI Extraction
+        ↓
+Classification Model
+        ↓
+Store Result in MySQL
+        ↓
+Return JSON Response
+
+model.save("saved_models/thyroid_inception_multiscale.h5")
+
+
+py -3.10 app\pipeline.py
+py -3.10 -m streamlit run app/dashboard.py
+
+py -3.10 -m streamlit run app\streamlit_app.py
+
+
+py -3.10 -m streamlit run app\streamlitt_app.py

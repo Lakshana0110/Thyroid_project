@@ -1,0 +1,15 @@
+saved_models/*.h5
+
+Thyroid Classification Dataset1/
+
+Thyroid Segmentation image1/
+
+Thyroid Segmentation mask1/
+
+segmented_output/
+
+*.log
+
+__pycache__/
+
+*.pyc
